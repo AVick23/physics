@@ -1,17 +1,17 @@
 :root {
-    --primary-bg: linear-gradient(135deg, #f8f5f0, #fdf9f3);
-    --secondary-bg: #e8e0d5;
-    --accent: #d4a5a5;
-    --accent-light: #f0d5d5;
-    --accent-deep: #b88a8a;
-    --text: #4a4a4a;
-    --light-text: #7a7a7a;
+    --primary-bg: linear-gradient(135deg, #16161a, #1c1c22);
+    --secondary-bg: #2a2a32;
+    --accent: #ff5e5e;
+    --accent-light: #ff8e8e1a; /* полупрозрачный светлый акцент */
+    --accent-deep: #e04545;
+    --text: #e6e6e6;
+    --light-text: #a8a8b3;
     --border-radius: 24px;
     --transition-fast: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     --transition-slow: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    --shadow: 0 10px 30px rgba(0,0,0,0.03);
-    --shadow-hover: 0 20px 40px rgba(0,0,0,0.08);
-    --glow: 0 0 20px rgba(212, 165, 165, 0.2);
+    --shadow: 0 8px 24px rgba(0,0,0,0.3);
+    --shadow-hover: 0 16px 40px rgba(0,0,0,0.4);
+    --glow: 0 0 20px rgba(255, 94, 94, 0.25);
 }
 
 * {
@@ -40,8 +40,8 @@ body::before {
     width: 100%;
     height: 100%;
     background: 
-        radial-gradient(circle at 20% 30%, rgba(212,165,165,0.03) 0%, transparent 40%),
-        radial-gradient(circle at 80% 70%, rgba(184,138,138,0.02) 0%, transparent 50%);
+        radial-gradient(circle at 20% 30%, rgba(255,94,94,0.03) 0%, transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(224,69,69,0.02) 0%, transparent 50%);
     pointer-events: none;
     z-index: -2;
 }
@@ -69,7 +69,7 @@ header::before {
     left: -50%;
     width: 200%;
     height: 200%;
-    background: radial-gradient(circle, rgba(212,165,165,0.05) 0%, transparent 70%);
+    background: radial-gradient(circle, rgba(255,94,94,0.04) 0%, transparent 70%);
     animation: pulse 8s infinite ease-in-out;
     z-index: -1;
 }
@@ -88,8 +88,8 @@ h1 {
     opacity: 0;
     transform: translateY(30px);
     animation: fadeInUp 1s forwards 0.3s;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.03);
-    background: linear-gradient(to right, var(--text), var(--accent-deep));
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+    background: linear-gradient(to right, var(--text), #ff8e8e);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -118,18 +118,18 @@ h1 {
 }
 
 .toc a {
-    color: var(--accent-deep);
+    color: #ff5e5e;
     text-decoration: none;
     padding: 0.8rem 1.5rem;
     border-radius: 50px;
-    background: var(--accent-light);
+    background: rgba(255, 94, 94, 0.08);
     font-size: 0.95rem;
     font-weight: 500;
     transition: var(--transition-fast);
-    box-shadow: var(--shadow);
+    box-shadow: inset 0 0 0 1px rgba(255,94,94,0.15);
     position: relative;
     overflow: hidden;
-    border: 1px solid rgba(212,165,165,0.2);
+    backdrop-filter: blur(8px);
 }
 
 .toc a::before {
@@ -139,15 +139,15 @@ h1 {
     left: -100%;
     width: 100%;
     height: 100%;
-    background: rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.05);
     transition: 0.5s;
 }
 
 .toc a:hover {
     transform: translateY(-5px) scale(1.03);
     box-shadow: var(--shadow-hover), var(--glow);
-    background: #fff;
-    border-color: var(--accent);
+    background: rgba(255,94,94,0.12);
+    border-color: transparent;
 }
 
 .toc a:hover::before {
@@ -171,7 +171,7 @@ section::before {
     left: 0;
     width: 100%;
     height: 1px;
-    background: linear-gradient(to right, transparent, var(--accent-light), transparent);
+    background: linear-gradient(to right, transparent, rgba(255,94,94,0.15), transparent);
     opacity: 0.5;
 }
 
@@ -184,7 +184,7 @@ h2 {
     font-size: 2.5rem;
     font-weight: 600;
     margin: 3rem 0 2rem;
-    color: var(--accent-deep);
+    color: #ff5e5e;
     position: relative;
     display: inline-block;
     opacity: 0;
@@ -243,53 +243,47 @@ section.visible p {
     transition: var(--transition-fast);
     position: relative;
     overflow: hidden;
-    border: 1px solid rgba(0,0,0,0.03);
-    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+    background: rgba(30,30,35,0.6);
 }
 
 .example {
-    background: linear-gradient(135deg, var(--accent-light), #f5eaea);
     border-left: 6px solid var(--accent);
 }
 
 .formula {
-    background: linear-gradient(135deg, #e8f0fa, #f0f5ff);
     border-left: 6px solid #6b9ac4;
 }
 
 .tip {
-    background: linear-gradient(135deg, #f0f5e8, #f7fbe8);
     border-left: 6px solid #a0c46b;
 }
 
 .history {
-    background: linear-gradient(135deg, #f8f0f5, #f0e8f0);
     border-left: 6px solid #c46ba0;
 }
 
 .task {
-    background: linear-gradient(135deg, #f0f5fa, #e8f0f5);
     border-left: 6px solid #6b9ac4;
 }
 
 .pro {
-    background: linear-gradient(135deg, #f5f0e8, #f0e8d5);
     border-left: 6px solid #c4a06b;
 }
 
 .graph {
-    background: linear-gradient(135deg, #e8f5f0, #f0f5e8);
     border-left: 6px solid #6bc4a0;
 }
 
 .example:hover, .formula:hover, .tip:hover, .history:hover, .task:hover, .pro:hover, .graph:hover {
     transform: translateY(-8px) scale(1.01);
     box-shadow: var(--shadow-hover), var(--glow);
-    border-color: rgba(0,0,0,0.08);
+    border-color: rgba(255,255,255,0.1);
 }
 
 /* Add glowing border on hover */
-.example:hover { border-color: var(--accent); }
+.example:hover { border-color: var(--accent); box-shadow: var(--shadow-hover), 0 0 25px rgba(255,94,94,0.3); }
 .formula:hover { border-color: #6b9ac4; }
 .tip:hover { border-color: #a0c46b; }
 .history:hover { border-color: #c46ba0; }
@@ -309,7 +303,7 @@ section.visible p {
     transition: transform 0.8s ease-out;
 }
 
-.example::before { background: var(--accent-deep); }
+.example::before { background: var(--accent); }
 .formula::before { background: #4a75b0; }
 .tip::before { background: #8aa840; }
 .history::before { background: #a8408a; }
@@ -323,35 +317,36 @@ section.visible p {
 
 /* ============= HIGHLIGHT & CODE ============= */
 .highlight {
-    color: var(--accent-deep);
+    color: #ff5e5e;
     font-weight: 700;
-    background: var(--accent-light);
+    background: rgba(255, 94, 94, 0.1);
     padding: 0.2rem 0.5rem;
     border-radius: 8px;
-    box-shadow: 0 3px 10px rgba(212,165,165,0.2);
-    border: 1px solid rgba(212,165,165,0.3);
+    box-shadow: 0 3px 10px rgba(255,94,94,0.15);
+    border: 1px solid rgba(255,94,94,0.2);
     transition: var(--transition-fast);
 }
 
 .highlight:hover {
-    box-shadow: 0 5px 15px rgba(212,165,165,0.3);
+    box-shadow: 0 5px 15px rgba(255,94,94,0.25);
     transform: translateY(-2px);
 }
 
 code {
     font-family: 'SF Mono', 'Courier New', monospace;
-    background: rgba(0,0,0,0.03);
+    background: rgba(255,255,255,0.05);
     padding: 0.3rem 0.6rem;
     border-radius: 6px;
     font-weight: 500;
-    border: 1px solid rgba(0,0,0,0.05);
-    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    color: #c8c8d3;
     transition: var(--transition-fast);
 }
 
 code:hover {
-    background: rgba(0,0,0,0.05);
-    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    background: rgba(255,255,255,0.08);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
 }
 
 /* ============= EMOJI & FLOATING ============= */
@@ -361,7 +356,7 @@ code:hover {
     margin-right: 10px;
     display: inline-block;
     animation: float 3s ease-in-out infinite;
-    filter: drop-shadow(2px 2px 3px rgba(0,0,0,0.1));
+    filter: drop-shadow(2px 2px 3px rgba(0,0,0,0.3));
 }
 
 @keyframes float {
@@ -381,9 +376,9 @@ code:hover {
 
 .circle {
     border-radius: 50%;
-    background: var(--accent-light);
+    background: rgba(255,94,94,0.05);
     animation: float 6s ease-in-out infinite;
-    box-shadow: var(--shadow);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
 }
 
 .circle:nth-child(1) {
@@ -416,12 +411,12 @@ footer {
     padding: 6rem 2rem 4rem;
     color: var(--light-text);
     font-size: 1.1rem;
-    border-top: 1px solid var(--secondary-bg);
+    border-top: 1px solid rgba(255,255,255,0.05);
     margin-top: 2rem;
-    background: #fdf9f3;
+    background: rgba(22,22,26,0.8);
     position: relative;
     overflow: hidden;
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(20px);
 }
 
 footer::before {
@@ -430,7 +425,7 @@ footer::before {
     top: -20px;
     right: 5%;
     font-size: 4rem;
-    opacity: 0.1;
+    opacity: 0.05;
     animation: spin 20s linear infinite;
     filter: blur(1px);
 }
@@ -483,6 +478,3 @@ footer::before {
 html {
     scroll-behavior: smooth;
 }
-
-/* Add subtle parallax to floating elements on mouse move (optional JS later) */
-
