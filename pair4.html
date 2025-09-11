@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Законы сохранения в механике</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Плавающие элементы фона -->
+    <div class="floating circle"></div>
+    <div class="floating circle"></div>
+    <div class="floating circle"></div>
+
+    <div class="container">
+        <!-- HEADER -->
+        <header>
+            <h1>Законы сохранения в механике</h1>
+            <div class="toc">
+                <a href="index.html">← Назад к курсу</a>
+                <a href="pair5.html">→ Следующая тема</a>
+            </div>
+            <p class="subtitle">Пошаговый онлайн-курс. Никаких пробелов, только ясные объяснения, живые примеры и логичная структура. Открой и начни учиться — всё уже готово для тебя.</p>
+            <div class="toc">
+                <a href="#lesson1">⚖️ Урок 1: Что вообще «сохраняется»?</a>
+                <a href="#lesson2">💥 Урок 2: Закон сохранения импульса</a>
+                <a href="#lesson3">⚡ Урок 3: Закон сохранения энергии</a>
+                <a href="#lesson4">🚗 Урок 4: Когда законы работают вместе</a>
+                <a href="#lesson5">🧠 Урок 5: Тест и самопроверка</a>
+            </div>
+        </header>
+
+        <!-- УРОК 1: Что вообще «сохраняется»? -->
+        <section id="lesson1">
+            <h2>⚖️ Урок 1: Что вообще «сохраняется»? И почему это фундаментально?</h2>
+            <p><strong>Добро пожаловать!</strong> Сегодня мы разберём два самых мощных закона во всей физике — законы сохранения. Они работают всегда и везде — от атомов до галактик.</p>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">🤔</span> Простыми словами</div>
+                <p>Во Вселенной есть величины, которые <strong>никогда не появляются из ниоткуда и не исчезают в никуда</strong> — они только <strong>перераспределяются</strong> или <strong>переходят из одной формы в другую</strong>.</p>
+                <p>В механике нас интересуют два:</p>
+                <ol>
+                    <li><strong>Импульс</strong> — мера движения тела.</li>
+                    <li><strong>Механическая энергия</strong> — сумма кинетической и потенциальной энергии.</li>
+                </ol>
+                <p>👉 Это как правила игры под названием «Реальность». Игнорируешь — проигрываешь (иногда буквально).</p>
+            </div>
+
+            <div class="material-card tip">
+                <div class="card-title"><span class="emoji">💡</span> Главная мысль</div>
+                <p>Эти законы позволяют <strong>предсказывать</strong> поведение систем, даже не зная всех деталей. Например, можно рассчитать, куда полетит ракета, не решая сложные уравнения — только через сохранение импульса!</p>
+            </div>
+
+            <div class="material-card history">
+                <div class="card-title"><span class="emoji">📚</span> Почему это важно?</div>
+                <p>Без этих законов вы не поймёте:</p>
+                <ul>
+                    <li>Почему нельзя создать вечный двигатель.</li>
+                    <li>Как работают автомобильные краш-тесты.</li>
+                    <li>Почему скейтбордист отлетает назад при прыжке.</li>
+                    <li>Как вообще летают ракеты в космосе.</li>
+                </ul>
+                <p>Это не «формулы для зачёта» — это <strong>ключ к пониманию устройства мира</strong>.</p>
+            </div>
+        </section>
+
+        <!-- УРОК 2: Закон сохранения импульса -->
+        <section id="lesson2">
+            <h2>💥 Урок 2: Закон сохранения импульса — «отдача» Вселенной</h2>
+            <p>Импульс — это не просто «количество движения». Это то, что позволяет объяснить, почему при выстреле отдаёт в плечо, а при прыжке с лодки — она отплывает назад.</p>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">🧮</span> Что такое импульс?</div>
+                <p>Импульс — это <strong>векторная величина</strong>, которая показывает, насколько «трудно остановить» тело.</p>
+                <div class="formula">
+                    <strong>Формула импульса:</strong><br>
+                    <code>→p = m · →v</code><br>
+                    где:<br>
+                    →p — импульс (вектор),<br>
+                    m — масса (кг),<br>
+                    →v — скорость (м/с).<br>
+                    <strong>Единица измерения:</strong> кг·м/с
+                </div>
+                <p>👉 Чем больше масса или скорость — тем больше импульс. И да — у него есть направление!</p>
+            </div>
+
+            <div class="material-card formula">
+                <div class="card-title"><span class="emoji">⚖️</span> Закон сохранения импульса (ЗСИ)</div>
+                <div class="formula">
+                    <strong>Формула:</strong><br>
+                    <code>→p₁ + →p₂ = →p₁' + →p₂'</code><br>
+                    или<br>
+                    <code>m₁·→v₁ + m₂·→v₂ = m₁·→v₁' + m₂·→v₂'</code>
+                </div>
+                <p>👉 Работает <strong>только в замкнутой системе</strong> — где сумма внешних сил = 0.</p>
+                <p><strong>Пример:</strong> Два шара на гладком столе, ракета в космосе, два конькобежца на льду.</p>
+            </div>
+
+            <div class="material-card example">
+                <div class="card-title"><span class="emoji">🔫</span> Пример: Отдача при выстреле</div>
+                <p>Пуля массой 0,01 кг вылетает со скоростью 800 м/с. Масса ружья — 4 кг. С какой скоростью оно отдаст назад?</p>
+                <div class="formula">
+                    <code>m_пули · v_пули + m_ружья · v_ружья = 0</code><br>
+                    <code>0,01 · 800 + 4 · v = 0</code><br>
+                    <code>8 + 4v = 0 → v = -2 м/с</code>
+                </div>
+                <p>👉 Минус означает: направление — назад. Ты отлетишь со скоростью 2 м/с.</p>
+            </div>
+
+            <div class="material-card tip">
+                <div class="card-title"><span class="emoji">⚠️</span> Ошибка новичков</div>
+                <p>Забывают, что импульс — <strong>вектор</strong>. Если тела движутся навстречу, их импульсы <strong>вычитаются</strong>!</p>
+                <p>✅ <strong>Как избежать:</strong> Всегда рисуйте ось и ставьте знаки (+/-) в зависимости от направления.</p>
+                <div class="img-container">
+                    <img src="3.png" alt="Описание изображения">
+                </div>
+            </div>
+
+            <div class="material-card task">
+                <div class="card-title"><span class="emoji">❓</span> Самопроверка</div>
+                <p>Два шара одинаковой массы летят навстречу друг другу с одинаковой скоростью. Чему равен суммарный импульс системы до столкновения? А после? Что будет, если они слипнутся?</p>
+                <div class="tip">
+                    💡 <strong>Подсказка:</strong> До: импульсы равны по модулю, но противоположны по направлению → сумма = 0. После: если слиплись — скорость = 0 → импульс = 0. ЗСИ выполняется!
+                </div>
+            </div>
+        </section>
+
+        <!-- УРОК 3: Закон сохранения энергии -->
+        <section id="lesson3">
+            <h2>⚡ Урок 3: Закон сохранения энергии — «ничто не даётся бесплатно»</h2>
+            <p>Энергия — это способность совершать работу. И она никогда не исчезает — только превращается из одной формы в другую.</p>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">🔋</span> Две формы энергии в механике</div>
+                <div class="formula">
+                    <strong>Кинетическая энергия (движение):</strong><br>
+                    <code>E_k = ½ m v²</code><br><br>
+                    <strong>Потенциальная энергия (высота):</strong><br>
+                    <code>E_p = m g h</code>
+                </div>
+                <p>👉 Кинетическая — чем быстрее, тем больше. Потенциальная — чем выше, тем больше.</p>
+            </div>
+
+            <div class="material-card formula">
+                <div class="card-title"><span class="emoji">🔄</span> Закон сохранения механической энергии (ЗСЭ)</div>
+                <div class="formula">
+                    <strong>Формула:</strong><br>
+                    <code>E_k1 + E_p1 = E_k2 + E_p2</code><br>
+                    или<br>
+                    <code>½ m v₁² + m g h₁ = ½ m v₂² + m g h₂</code>
+                </div>
+                <p>👉 Работает <strong>только если нет трения, сопротивления воздуха и других потерь</strong>.</p>
+                <p>✅ <strong>Лайфхак:</strong> Массу m часто можно сократить — она не влияет на результат!</p>
+            </div>
+
+            <div class="material-card example">
+                <div class="card-title"><span class="emoji">🎢</span> Пример: Американские горки</div>
+                <p>Вагончик на вершине (h=20 м, v=0). Чему равна скорость внизу (если нет трения)?</p>
+                <div class="formula">
+                    <code>m g h = ½ m v²</code><br>
+                    <code>g h = ½ v² → v = √(2 g h)</code><br>
+                    <code>v = √(2 · 10 · 20) = √400 = 20 м/с</code>
+                </div>
+                <p>👉 Это 72 км/ч — и всё это только за счёт высоты!</p>
+            </div>
+
+            <div class="material-card tip">
+                <div class="card-title"><span class="emoji">⚠️</span> Ошибка новичков</div>
+                <p>Думают, что если тело остановилось — энергия «исчезла». <strong>Нет!</strong> Она превратилась в тепло, звук, деформацию.</p>
+                <p>✅ <strong>Как избежать:</strong> Всегда спрашивайте: «Куда делась энергия?» — и ищите её в других формах.</p>
+            </div>
+
+            <div class="material-card task">
+                <div class="card-title"><span class="emoji">❓</span> Самопроверка</div>
+                <p>Тело массой 2 кг падает с высоты 10 м. Чему равна его скорость на высоте 5 м? (g=10 м/с², трением пренебречь)</p>
+                <div class="tip">
+                    💡 <strong>Решение:</strong><br>
+                    <code>½ m v₁² + m g h₁ = ½ m v₂² + m g h₂</code><br>
+                    Начало: v₁=0, h₁=10 → <code>m g · 10 = ½ m v₂² + m g · 5</code><br>
+                    Сокращаем m: <code>100 = ½ v₂² + 50 → ½ v₂² = 50 → v₂² = 100 → v₂ = 10 м/с</code>
+                </div>
+            </div>
+        </section>
+
+        <!-- УРОК 4: Когда законы работают вместе -->
+        <section id="lesson4">
+            <h2>🚗 Урок 4: Когда законы работают вместе — и как это спасает жизни</h2>
+            <p>В реальном мире часто нужно применять оба закона сразу — особенно при неупругих столкновениях (когда тела «слипаются»).</p>
+
+            <div class="material-card example">
+                <div class="card-title"><span class="emoji">🚘</span> Пример: Автокатастрофа</div>
+                <p>Машина 1000 кг едет 20 м/с. В неё врезается навстречу машина 1500 кг со скоростью 10 м/с. После удара они движутся вместе. Найдите скорость.</p>
+                <div class="formula">
+                    <strong>Решение через ЗСИ:</strong><br>
+                    <code>m₁ v₁ + m₂ v₂ = (m₁ + m₂) v'</code><br>
+                    <code>1000·20 + 1500·(-10) = (2500) · v'</code><br>
+                    <code>20 000 - 15 000 = 2500 v' → v' = 5000 / 2500 = 2 м/с</code>
+                </div>
+                <p>👉 Машины покатятся в сторону первой машины со скоростью 2 м/с.</p>
+            </div>
+
+            <div class="material-card pro">
+                <div class="card-title"><span class="emoji">📉</span> Потери энергии</div>
+                <p>Посчитаем, сколько энергии «потерялось» (превратилось в тепло и деформацию):</p>
+                <div class="formula">
+                    <strong>До:</strong><br>
+                    <code>E₁ = ½·1000·20² = 200 000 Дж</code><br>
+                    <code>E₂ = ½·1500·10² = 75 000 Дж</code><br>
+                    <code>ΣE = 275 000 Дж</code><br><br>
+                    <strong>После:</strong><br>
+                    <code>E' = ½·2500·2² = 5 000 Дж</code><br><br>
+                    <strong>Потери:</strong> 275 000 - 5 000 = <strong>270 000 Дж</strong>
+                </div>
+                <p>👉 Вот почему инженеры делают «зону деформации» — чтобы эта энергия не дошла до пассажира!</p>
+            </div>
+        </section>
+
+        <!-- УРОК 5: Тест -->
+        <section id="lesson5">
+            <h2>🧠 Урок 5: Проверь себя — финальный тест</h2>
+            <p>Поздравляем! Вы прошли весь курс. Теперь проверьте, насколько хорошо вы усвоили материал. Выберите один правильный ответ на каждый вопрос.</p>
+
+            <div class="material-card task">
+                <div class="card-title"><span class="emoji">❓</span> Вопрос 1</div>
+                <p>В каком случае работает закон сохранения импульса?</p>
+                <div class="test-option">а) Машина тормозит на светофоре</div>
+                <div class="test-option">б) Два шара сталкиваются на гладком столе</div>
+                <div class="test-option">в) Мяч падает с балкона</div>
+            </div>
+
+            <div class="material-card task">
+                <div class="card-title"><span class="emoji">❓</span> Вопрос 2</div>
+                <p>Какая энергия сохраняется при скатывании с горки без трения?</p>
+                <div class="test-option">а) Только кинетическая</div>
+                <div class="test-option">б) Только потенциальная</div>
+                <div class="test-option">в) Сумма кинетической и потенциальной</div>
+            </div>
+
+            <div class="material-card task">
+                <div class="card-title"><span class="emoji">❓</span> Вопрос 3</div>
+                <p>При неупругом ударе сохраняется...</p>
+                <div class="test-option">а) Только энергия</div>
+                <div class="test-option">б) Только импульс</div>
+                <div class="test-option">в) И энергия, и импульс</div>
+            </div>
+
+            <div class="material-card task">
+                <div class="card-title"><span class="emoji">❓</span> Вопрос 4</div>
+                <p>Тело массой 1 кг падает с высоты 20 м. Чему равна его скорость у земли? (g=10 м/с²)</p>
+                <div class="test-option">а) 10 м/с</div>
+                <div class="test-option">б) 20 м/с</div>
+                <div class="test-option">в) 40 м/с</div>
+            </div>
+
+            <div class="material-card task">
+                <div class="card-title"><span class="emoji">❓</span> Вопрос 5</div>
+                <p>Почему нельзя создать вечный двигатель?</p>
+                <div class="test-option">а) Нарушается закон сохранения импульса</div>
+                <div class="test-option">б) Нарушается закон сохранения энергии</div>
+                <div class="test-option">в) Нарушается закон всемирного тяготения</div>
+            </div>
+
+            <div class="material-card tip">
+                <div class="card-title"><span class="emoji">🔑</span> Ответы и самопроверка</div>
+                <p><strong>Правильные ответы:</strong> 1 — б, 2 — в, 3 — б, 4 — б (v = √(2gh) = √400 = 20 м/с), 5 — б.</p>
+                <p>✅ <strong>5/5</strong> — Вы отлично усвоили курс! Поздравляем!<br>
+                   ✅ <strong>4/5</strong> — Очень хорошо! Повторите один раздел.<br>
+                   ✅ <strong>3/5 или меньше</strong> — Не расстраивайтесь! Пройдите курс ещё раз — теперь вы поймёте ещё больше.</p>
+            </div>
+
+            <div class="material-card pro">
+                <div class="card-title"><span class="emoji">🎓</span> Что дальше?</div>
+                <p>Вы освоили законы сохранения — одну из самых мощных тем в физике. Следующий шаг — <strong>динамика вращательного движения</strong> и <strong>момент импульса</strong>. У вас отлично получается — продолжайте в том же духе!</p>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>📚 Повторить материал</h3>
+                    <ul>
+                        <li><a href="#lesson1">⚖️ Урок 1: Что вообще «сохраняется»?</a></li>
+                        <li><a href="#lesson2">💥 Урок 2: Закон сохранения импульса</a></li>
+                        <li><a href="#lesson3">⚡ Урок 3: Закон сохранения энергии</a></li>
+                        <li><a href="#lesson4">🚗 Урок 4: Когда законы работают вместе</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>🧠 Ключевые формулы</h3>
+                    <ul>
+                        <li>Импульс: <code>→p = m·→v</code></li>
+                        <li>ЗСИ: <code>Σ→p_до = Σ→p_после</code></li>
+                        <li>Кинетическая энергия: <code>E_k = ½ m v²</code></li>
+                        <li>Потенциальная энергия: <code>E_p = m g h</code></li>
+                        <li>ЗСЭ (без потерь): <code>E_k1 + E_p1 = E_k2 + E_p2</code></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>🚀 Что дальше?</h3>
+                    <p>Поздравляем с завершением курса! Вы готовы к следующему уровню:</p>
+                    <ul>
+                        <li><strong>Динамика вращения</strong> — момент силы, момент инерции</li>
+                        <li><strong>Закон сохранения момента импульса</strong> — почему фигуристы крутятся быстрее, когда поджимают руки</li>
+                        <li><strong>Механические колебания</strong> — маятники, пружины, резонанс</li>
+                        <li><strong>Волны</strong> — звук, свет, интерференция</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>📖 Источники и справочники</h3>
+                    <ul>
+                        <li><a href="https://ru.wikipedia.org/wiki/Закон_сохранения_импульса" target="_blank">Википедия: Закон сохранения импульса</a></li>
+                        <li><a href="https://fizi4ka.ru/egje-2025-po-fizike/zakon-sohranenija-mehanicheskoj-jenergii.html" target="_blank">Fizi4ka: Закон сохранения энергии</a></li>
+                        <li><a href="https://interneturok.ru/lesson/physics/9-klass/zakony-vzaimodejstviya-i-dvizheniya-tel/zakon-sohraneniya-impulsa" target="_blank">ИнтернетУрок: ЗСИ</a></li>
+                        <li><a href="https://www.yaklass.ru/p/fizika/9-klass/zakon-sohraneniia-impulsa-12596/re-44893060-8c18-4db3-94aa-19942b42cb7d" target="_blank">ЯКласс: Задачи на ЗСИ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © 2025 • Онлайн-курс «Законы сохранения» • Основано на фундаментальных принципах классической механики • 
+                <a href="#lesson5">Пройти тест снова</a> • Учитесь с удовольствием!
+            </div>
+        </footer>
+    </div>
+
+    <!-- Скрипт для анимации при прокрутке -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const sections = document.querySelectorAll("section");
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("visible");
+                        // Анимация заголовков и параграфов внутри
+                        const h2 = entry.target.querySelector('h2');
+                        const ps = entry.target.querySelectorAll('p');
+                        if (h2) h2.style.animation = "fadeIn 0.6s ease-out forwards";
+                        ps.forEach(p => {
+                            p.style.animation = "fadeIn 0.6s ease-out forwards";
+                        });
+                    }
+                });
+            }, { threshold: 0.1 });
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
