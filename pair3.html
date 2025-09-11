@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Основы динамики</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Плавающие элементы фона -->
+    <div class="floating circle"></div>
+    <div class="floating circle"></div>
+    <div class="floating circle"></div>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <header>
+            <h1>Основы динамики</h1>
+            <div class="toc">
+                <a href="index.html">← Назад к курсу</a>
+                <a href="pair4.html">→ Четвёртая пара</a>
+            </div>
+            <p class="subtitle">Пошаговый онлайн-курс. Никаких пробелов, только ясные объяснения, живые примеры и логичная структура. Открой и начни учиться — всё уже готово для тебя.</p>
+            <div class="toc">
+                <a href="#lesson1">⚖️ Урок 1: Что такое динамика?</a>
+                <a href="#lesson2">💥 Урок 2: Сила — причина ускорения</a>
+                <a href="#lesson3">🧱 Урок 3: Масса — мера инертности</a>
+                <a href="#lesson4">📜 Урок 4: Три закона Ньютона</a>
+                <a href="#lesson5">🌍 Урок 5: Гравитация и вес</a>
+                <a href="#lesson6">🌀 Урок 6: Упругость и трение</a>
+                <a href="#lesson7">🚀 Урок 7: Движение в космосе</a>
+                <a href="#lesson8">🧠 Урок 8: Тест и самопроверка</a>
+            </div>
+        </header>
+
+        <!-- УРОК 1: Что такое динамика? -->
+        <section id="lesson1">
+            <h2>⚖️ Урок 1: Что такое динамика?</h2>
+            <p><strong>Добро пожаловать в мир причин!</strong> Кинематика отвечала на вопрос «как движется?». Динамика отвечает на вопрос «почему?».</p>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">🤔</span> Простыми словами</div>
+                <p>Динамика — это раздел механики, который изучает <strong>причины движения</strong>. Почему тело ускоряется? Почему останавливается? Почему движется по кругу?</p>
+                <p>Ответ всегда один: <strong>потому что на него действуют силы</strong>.</p>
+                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
+                    💡 <strong>Главное отличие от кинематики:</strong> Кинематика — описание (траектория, скорость, ускорение). Динамика — объяснение (силы → ускорение → изменение движения).
+                </div>
+            </div>
+
+            <div class="material-card history">
+                <div class="card-title"><span class="emoji">📚</span> Почему это важно?</div>
+                <p>Без динамики мы бы не смогли:</p>
+                <ul>
+                    <li>Построить мост — не рассчитали бы нагрузки.</li>
+                    <li>Запустить спутник — не вычислили бы тягу ракеты.</li>
+                    <li>Спроектировать автомобиль — не поняли бы, как тормоза останавливают машину.</li>
+                </ul>
+                <p>Динамика — основа инженерии, астрофизики, робототехники и многого другого.</p>
+            </div>
+        </section>
+
+        <!-- УРОК 2: Сила — причина ускорения -->
+        <section id="lesson2">
+            <h2>💥 Урок 2: Сила — причина ускорения</h2>
+            <p>Сила — главный герой динамики. Это не магия, а физическая величина, которую можно измерить и рассчитать.</p>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">💪</span> Что такое сила?</div>
+                <p>Это <strong>мера взаимодействия</strong> между телами. Сила — причина <strong>изменения скорости</strong> (то есть ускорения).</p>
+                <p>Сила — вектор: имеет величину, направление и точку приложения.</p>
+                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(107,154,196,0.1); border-left: 4px solid #6b9ac4; border-radius: 8px;">
+                    🧮 <strong>Единица измерения:</strong> Ньютон (Н) = кг·м/с².<br>
+                    <strong>1 Н</strong> — это сила, которая телу массой 1 кг сообщает ускорение 1 м/с².
+                </div>
+                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
+                    💡 <strong>Важно:</strong> Сила ≠ движение. Сила = <em>изменение</em> движения. Если тело движется равномерно — сумма сил = 0.
+                </div>
+            </div>
+
+            <div class="material-card example">
+                <div class="card-title"><span class="emoji">🚗</span> Живой пример</div>
+                <p>Автомобиль едет с постоянной скоростью 60 км/ч по прямой.</p>
+                <ul>
+                    <li><strong>Ускорение = 0</strong> → значит, <strong>ΣF = 0</strong>.</li>
+                    <li>Сила тяги двигателя = силе сопротивления воздуха + силе трения качения.</li>
+                    <li>Если водитель нажимает на газ — сила тяги > сил сопротивления → ускорение > 0 → скорость растёт.</li>
+                </ul>
+                <p>👉 <strong>Вывод:</strong> Чтобы изменить движение — нужно приложить силу.</p>
+            </div>
+        </section>
+
+        <!-- УРОК 3: Масса — мера инертности -->
+        <section id="lesson3">
+            <h2>🧱 Урок 3: Масса — мера инертности</h2>
+            <p>Масса — не просто «количество вещества». В динамике это — <strong>мера сопротивления ускорению</strong>.</p>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">⚖️</span> Инертная масса</div>
+                <p>Чем больше масса — тем труднее изменить скорость тела.</p>
+                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(107,154,196,0.1); border-left: 4px solid #6b9ac4; border-radius: 8px;">
+                    🧮 Из II закона Ньютона: <code>m = F / a</code><br>
+                    При одной и той же силе F: чем больше m — тем меньше a.
+                </div>
+                <p>Пример: толкнуть тележку с продуктами → легко. Толкнуть гружёный грузовик → почти невозможно. Масса грузовика >> массы тележки.</p>
+            </div>
+
+            <div class="material-card pro">
+                <div class="card-title"><span class="emoji">🌌</span> Гравитационная масса</div>
+                <p>Масса также определяет, с какой силой тело притягивается к другим телам (например, к Земле).</p>
+                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(107,154,196,0.1); border-left: 4px solid #6b9ac4; border-radius: 8px;">
+                    🧮 Закон тяготения: <code>F = G·m₁·m₂ / r²</code><br>
+                    Чем больше масса — тем сильнее притяжение.
+                </div>
+                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
+                    💡 <strong>Фундаментальный факт:</strong> Инертная и гравитационная массы равны. Именно на этом построена общая теория относительности Эйнштейна. Это не случайность — это закон природы.
+                </div>
+            </div>
+        </section>
+
+        <!-- УРОК 4: Три закона Ньютона -->
+        <section id="lesson4">
+            <h2>📜 Урок 4: Три закона Ньютона — фундамент всего</h2>
+            <p>Эти три закона — как три кита, на которых держится вся классическая механика. Их нужно не просто запомнить — нужно <strong>понять</strong>.</p>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">🛑</span> I закон — инерции</div>
+                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(196,107,160,0.1); border-left: 4px solid #c46ba0; border-radius: 8px;">
+                    🧮 <strong>Формулировка:</strong> Если <code>ΣF = 0</code>, то <code>v = const</code> (включая v = 0).
+                </div>
+                <p>Тело не меняет скорость без внешней причины (силы).</p>
+                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
+                    💡 <strong>Следствие:</strong> Определяет <strong>инерциальные системы отсчёта</strong> — где этот закон работает. В ускоряющемся лифте — не работает.
+                </div>
+            </div>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">🚀</span> II закон — основной</div>
+                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(196,107,160,0.1); border-left: 4px solid #c46ba0; border-radius: 8px;">
+                    🧮 <strong>Формула:</strong> <code>ΣF = ma</code><br>
+                    Ускорение прямо пропорционально сумме сил и обратно — массе.<br>
+                    Направление ускорения = направлению суммы сил.
+                </div>
+                <p>Это — основное уравнение динамики. Решая его — находишь движение.</p>
+            </div>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">🤝</span> III закон — действия-противодействия</div>
+                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(196,107,160,0.1); border-left: 4px solid #c46ba0; border-radius: 8px;">
+                    🧮 <strong>Формула:</strong> <code>F₁→₂ = –F₂→₁</code><br>
+                    Силы всегда в паре, равны по модулю, противоположны по направлению, приложены к <em>разным</em> телам.
+                </div>
+                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
+                    💡 <strong>Пример:</strong> Вы идёте — нога давит на землю назад → земля давит на вас вперёд. Сила на землю и сила на вас — пара. Поэтому вы движетесь вперёд, а Земля... почти не движется (её масса огромна → ускорение ≈ 0).
+                </div>
+            </div>
+        </section>
+
+        <!-- УРОК 5: Гравитация и вес -->
+        <section id="lesson5">
+            <h2>🌍 Урок 5: Гравитация и вес — почему мы не улетаем</h2>
+            <p>Гравитация — самая загадочная сила. Она действует на расстоянии, без контакта. А вес — это не то, что вы думаете.</p>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">🌌</span> Закон всемирного тяготения</div>
+                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(107,196,160,0.1); border-left: 4px solid #6bc4a0; border-radius: 8px;">
+                    🧮 <strong>Формула:</strong> <code>F = G · (m₁·m₂) / r²</code><br>
+                    <strong>G</strong> = 6.67·10⁻¹¹ Н·м²/кг² — гравитационная постоянная.<br>
+                    <strong>r</strong> — расстояние между центрами масс.
+                </div>
+                <p>Любые два тела притягиваются. Чем больше массы — тем сильнее. Чем дальше — тем слабее (по квадрату расстояния!).</p>
+            </div>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">⬇️</span> Сила тяжести</div>
+                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(107,196,160,0.1); border-left: 4px solid #6bc4a0; border-radius: 8px;">
+                    🧮 <strong>Формула:</strong> <code>Fтяж = mg</code><br>
+                    где <code>g = G·Mпланеты / R²</code><br>
+                    На Земле: <code>g ≈ 9.8 м/с²</code>. На Луне — ≈ 1.6 м/с².
+                </div>
+            </div>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">⚖️</span> Вес — это не масса!</div>
+                <p>Вес — это <strong>сила, с которой тело давит на опору</strong> (или растягивает подвес).</p>
+                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(107,196,160,0.1); border-left: 4px solid #6bc4a0; border-radius: 8px;">
+                    🧮 <strong>Формула:</strong> <code>P = m(g ± a)</code><br>
+                    "+" — если опора ускоряется вверх (перегрузка).<br>
+                    "–" — если вниз (уменьшение веса).<br>
+                    Если <code>a = g</code> → <code>P = 0</code> → невесомость.
+                </div>
+                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
+                    💡 <strong>Невесомость — не отсутствие гравитации!</strong> На МКС g ≈ 8.7 м/с². Просто станция и всё внутри падают вместе → нет давления на пол → ощущение «парения».
+                </div>
+            </div>
+        </section>
+
+        <!-- УРОК 6: Упругость и трение -->
+        <section id="lesson6">
+            <h2>🌀 Урок 6: Упругость и трение — силы в контакте</h2>
+            <p>Эти силы возникают при непосредственном контакте тел. Без них мы бы не могли ходить, держать предметы или ездить на машине.</p>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">🌀</span> Силы упругости</div>
+                <p>Возникают при деформации тела. Стремятся вернуть тело в исходную форму.</p>
+                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(107,154,196,0.1); border-left: 4px solid #6b9ac4; border-radius: 8px;">
+                    🧮 <strong>Закон Гука:</strong> <code>Fупр = –k·Δx</code><br>
+                    <strong>k</strong> — жёсткость (Н/м), <strong>Δx</strong> — удлинение.<br>
+                    "–" — сила направлена против деформации.
+                </div>
+                <p>Пример: пружина, резинка, прогиб доски под ногами.</p>
+            </div>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">🧱</span> Силы трения</div>
+                <p>Препятствуют относительному движению поверхностей.</p>
+                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(107,154,196,0.1); border-left: 4px solid #6b9ac4; border-radius: 8px;">
+                    🧮 <strong>Трение покоя:</strong> <code>Fтр.пок ≤ μ₀·N</code> — удерживает тело на месте.<br>
+                    <strong>Трение скольжения:</strong> <code>Fтр = μ·N</code> — действует при движении.<br>
+                    <strong>N</strong> — сила нормальной реакции опоры (часто = mg).
+                </div>
+                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
+                    💡 <strong>Почему трение — друг?</strong> Без него: ноги скользили бы, машины не ехали, ручки выпадали бы из рук. Трение — не враг, а необходимое условие жизни.
+                </div>
+            </div>
+        </section>
+
+        <!-- УРОК 7: Движение в космосе -->
+        <section id="lesson7">
+            <h2>🚀 Урок 7: Движение в космосе — от яблок до спутников</h2>
+            <p>Законы Ньютона и гравитация объясняют всё — от падения яблока до движения планет. Давайте свяжем это воедино.</p>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">🛰️</span> Первая космическая скорость</div>
+                <p>Минимальная скорость, чтобы стать спутником планеты.</p>
+                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(107,196,160,0.1); border-left: 4px solid #6bc4a0; border-radius: 8px;">
+                    🧮 <strong>Формула:</strong> <code>v₁ = √(g·R) = √(G·M / R)</code><br>
+                    Для Земли: <strong>≈ 7.9 км/с</strong>.<br>
+                    При этой скорости: сила тяжести = центростремительная сила → орбита.
+                </div>
+            </div>
+
+            <div class="material-card concept">
+                <div class="card-title"><span class="emoji">🪐</span> Законы Кеплера</div>
+                <p>Описывают движение планет — следствия закона тяготения.</p>
+                <ul>
+                    <li><strong>1-й закон:</strong> Орбиты — эллипсы, Солнце в фокусе.</li>
+                    <li><strong>2-й закон:</strong> Радиус-вектор за равные времена заметает равные площади (планета быстрее в перигелии).</li>
+                    <li><strong>3-й закон:</strong> <code>T² ~ a³</code> — чем дальше планета, тем дольше год.</li>
+                </ul>
+                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
+                    💡 <strong>Смысл:</strong> Гравитация управляет космосом. Всё движется по строгим, предсказуемым законам.
+                </div>
+            </div>
+        </section>
+
+        <!-- УРОК 8: Тест -->
+        <section id="lesson8">
+            <h2>🧠 Урок 8: Проверь себя — финальный тест</h2>
+            <p>Поздравляем! Вы прошли весь курс. Теперь проверьте, насколько хорошо вы усвоили материал. Выберите один правильный ответ на каждый вопрос.</p>
+
+            <div class="material-card task">
+                <div class="card-title"><span class="emoji">❓</span> Вопрос 1</div>
+                <p>Что является причиной ускорения тела?</p>
+                <div class="test-option">а) Скорость</div>
+                <div class="test-option">б) Масса</div>
+                <div class="test-option">в) Сила</div>
+            </div>
+
+            <div class="material-card task">
+                <div class="card-title"><span class="emoji">❓</span> Вопрос 2</div>
+                <p>Как формулируется II закон Ньютона?</p>
+                <div class="test-option">а) F = mv</div>
+                <div class="test-option">б) F = ma</div>
+                <div class="test-option">в) F = m/g</div>
+            </div>
+
+            <div class="material-card task">
+                <div class="card-title"><span class="emoji">❓</span> Вопрос 3</div>
+                <p>Силы действия и противодействия приложены...</p>
+                <div class="test-option">а) К одному телу</div>
+                <div class="test-option">б) К разным телам</div>
+                <div class="test-option">в) К центру Земли</div>
+            </div>
+
+            <div class="material-card task">
+                <div class="card-title"><span class="emoji">❓</span> Вопрос 4</div>
+                <p>Что такое вес тела?</p>
+                <div class="test-option">а) Масса тела</div>
+                <div class="test-option">б) Сила притяжения к Земле</div>
+                <div class="test-option">в) Сила давления на опору</div>
+            </div>
+
+            <div class="material-card task">
+                <div class="card-title"><span class="emoji">❓</span> Вопрос 5</div>
+                <p>При какой скорости тело становится спутником Земли?</p>
+                <div class="test-option">а) 5.5 км/с</div>
+                <div class="test-option">б) 7.9 км/с</div>
+                <div class="test-option">в) 11.2 км/с</div>
+            </div>
+
+            <div class="material-card tip">
+                <div class="card-title"><span class="emoji">🔑</span> Ответы и самопроверка</div>
+                <p><strong>Правильные ответы:</strong> 1 — в, 2 — б, 3 — б, 4 — в, 5 — б.</p>
+                <p>✅ <strong>5/5</strong> — Вы отлично усвоили курс! Поздравляем!<br>
+                   ✅ <strong>4/5</strong> — Очень хорошо! Повторите один раздел.<br>
+                   ✅ <strong>3/5 или меньше</strong> — Не расстраивайтесь! Пройдите курс ещё раз — теперь вы поймёте ещё больше.</p>
+                <p>📌 <strong>Совет:</strong> Вернитесь к тем разделам, где были ошибки. Курс всегда здесь — учитесь в своём темпе.</p>
+            </div>
+
+            <div class="material-card pro">
+                <div class="card-title"><span class="emoji">🎓</span> Что дальше?</div>
+                <p>Вы освоили динамику — вторую ступень механики. Следующий шаг — <strong>законы сохранения</strong> (импульс, энергия) и <strong>статика</strong> (равновесие тел). У вас отлично получается — продолжайте в том же духе!</p>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <div class="footer-content">
+
+                <div class="footer-section">
+                    <h3>📚 Повторить материал</h3>
+                    <ul>
+                        <li><a href="#lesson1">⚖️ Урок 1: Что такое динамика?</a></li>
+                        <li><a href="#lesson2">💥 Урок 2: Сила</a></li>
+                        <li><a href="#lesson3">🧱 Урок 3: Масса</a></li>
+                        <li><a href="#lesson4">📜 Урок 4: Законы Ньютона</a></li>
+                        <li><a href="#lesson5">🌍 Урок 5: Гравитация и вес</a></li>
+                        <li><a href="#lesson6">🌀 Урок 6: Упругость и трение</a></li>
+                        <li><a href="#lesson7">🚀 Урок 7: Космос</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>🧠 Ключевые понятия</h3>
+                    <ul>
+                        <li>Сила — причина ускорения (F = ma)</li>
+                        <li>Масса — мера инертности и гравитации</li>
+                        <li>I закон — инерция (ΣF=0 ⇒ v=const)</li>
+                        <li>III закон — действие = противодействие (на разные тела!)</li>
+                        <li>Вес ≠ масса (P = m(g ± a))</li>
+                        <li>Невесомость — когда P=0 (a=g)</li>
+                        <li>Первая космическая скорость — 7.9 км/с</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>🚀 Что дальше?</h3>
+                    <p>Поздравляем с завершением курса! Вы готовы к следующему уровню:</p>
+                    <ul>
+                        <li><strong>Законы сохранения</strong> — импульс, энергия, момент импульса</li>
+                        <li><strong>Статика</strong> — условия равновесия тел</li>
+                        <li><strong>Механика жидкостей и газов</strong> — давление, закон Паскаля, Архимед</li>
+                        <li><strong>Колебания и волны</strong> — маятники, звук, свет</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>📖 Источники и справочники</h3>
+                    <ul>
+                        <li><a href="https://ru.wikipedia.org/wiki/Динамика  " target="_blank">Википедия: Динамика</a></li>
+                        <li><a href="https://skysmart.ru/articles/physics/osnovy-dinamiki  " target="_blank">Skysmart: Основы динамики</a></li>
+                        <li><a href="https://www.yaklass.ru/p/fizika/9-klass/zakony-niutona-12596  " target="_blank">ЯКласс: Законы Ньютона</a></li>
+                        <li><a href="https://interneturok.ru/lesson/physics/9-klass/zakony-vzaimodejstviya-i-dvizheniya-tel/sila-v-mehanike  " target="_blank">ИнтернетУрок: Силы в механике</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © 2025 • Онлайн-курс «Динамика с нуля» • Основано на фундаментальных принципах классической механики • 
+                <a href="#lesson8">Пройти тест снова</a> • Учитесь с удовольствием!
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Скрипт для анимации при прокрутке -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const sections = document.querySelectorAll("section");
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("visible");
+                        // Анимация заголовков и параграфов внутри
+                        const h2 = entry.target.querySelector('h2');
+                        const ps = entry.target.querySelectorAll('p');
+                        if (h2) h2.style.animation = "fadeIn 0.6s ease-out forwards";
+                        ps.forEach(p => {
+                            p.style.animation = "fadeIn 0.6s ease-out forwards";
+                        });
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+
+</body>
+</html>

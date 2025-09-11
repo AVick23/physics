@@ -3,492 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Онлайн-курс: Кинематика с нуля — Учись сам!</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Курс по физике</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Подключи свой CSS-файл -->
 </head>
 <body>
-
-    <!-- Плавающие элементы фона -->
-    <div class="floating circle"></div>
-    <div class="floating circle"></div>
-    <div class="floating circle"></div>
 
     <div class="container">
 
         <!-- HEADER -->
         <header>
-            <h1>Кинематика: Учись сам — с нуля до эксперта</h1>
-            <p class="subtitle">Пошаговый онлайн-курс. Никаких пробелов, только ясные объяснения, живые примеры и логичная структура. Открой и начни учиться — всё уже готово для тебя.</p>
+            <h1>Курс по физике</h1>
+            <p class="subtitle">Погрузись в мир законов Ньютона, электричества, термодинамики и квантовой механики. Каждая пара — шаг к пониманию Вселенной.</p>
+
             <div class="toc">
-                <a href="#lesson1">📍 Урок 1: Что такое движение?</a>
-                <a href="#lesson2">📏 Урок 2: Система отсчёта</a>
-                <a href="#lesson3">🎯 Урок 3: Модели тел</a>
-                <a href="#lesson4">📊 Урок 4: Скаляры и векторы</a>
-                <a href="#lesson5">⏱️ Урок 5: Прямолинейное движение</a>
-                <a href="#lesson6">🌀 Урок 6: Движение по окружности</a>
-                <a href="#lesson7">🌍 Урок 7: Относительность Галилея</a>
-                <a href="#lesson8">🧠 Урок 8: Тест и самопроверка</a>
+                <a href="pair1.html">Первая пара</a>
+                <a href="pair2.html">Вторая пара</a>
+                <a href="pair3.html">Третья пара</a>
             </div>
         </header>
 
-        <!-- УРОК 1: Что такое механическое движение? -->
-        <section id="lesson1">
-            <h2>📍 Урок 1: Что такое механическое движение?</h2>
-            <p><strong>Добро пожаловать на первый урок!</strong> Мы начнём с самого главного — с определения. Не переживайте, если что-то кажется сложным — мы всё разберём шаг за шагом.</p>
+        <!-- FLOATING CIRCLES (декор) -->
+        <div class="floating circle"></div>
+        <div class="floating circle"></div>
+        <div class="floating circle"></div>
 
+        <!-- ОПИСАНИЕ КУРСА -->
+        <section>
+            <h2>Что тебя ждёт?</h2>
+            <p>Каждая пара — это тщательно подготовленный урок, сочетающий теорию, визуализации, примеры и задачи. Мы начинаем с основ и постепенно переходим к сложным темам, чтобы ты не просто запомнил формулы, а понял суть физических явлений.</p>
+            
             <div class="material-card concept">
-                <div class="card-title"><span class="emoji">🤔</span> Простыми словами</div>
-                <p>Механическое движение — это когда что-то <strong>меняет своё положение</strong> в пространстве с течением времени.</p>
-                <p>Примеры вокруг нас:</p>
-                <ul>
-                    <li>Автомобиль едет по дороге → меняет положение относительно домов.</li>
-                    <li>Человек идёт по улице → меняет положение относительно фонарей.</li>
-                    <li>Стрелка часов движется → меняет положение относительно циферблата.</li>
-                </ul>
-                <p>Даже молекулы в воздухе двигаются — это тоже механическое движение, просто очень маленькое!</p>
-            </div>
-
-            <div class="material-card tip">
-                <div class="card-title"><span class="emoji">💡</span> Главная мысль</div>
-                <p>Движение — всегда <strong>относительно чего-то</strong>. Автомобиль движется относительно дороги, но пассажир внутри него — относительно сиденья — может быть неподвижен. Об этом подробнее в Уроке 2.</p>
-            </div>
-
-            <div class="material-card history">
-                <div class="card-title"><span class="emoji">📚</span> Почему это важно?</div>
-                <p>Кинематика — это раздел физики, который <strong>описывает движение</strong>, не объясняя, почему оно происходит (это уже динамика). Знание кинематики — основа для понимания всей механики, от автомобиля до космических ракет.</p>
-            </div>
-        </section>
-
-        <!-- УРОК 2: Система отсчёта -->
-        <section id="lesson2">
-            <h2>📏 Урок 2: Система отсчёта — почему всё относительно</h2>
-            <p>Теперь, когда мы знаем, что такое движение, давайте поймём, <strong>как его измерять</strong>. Ведь чтобы сказать, что тело движется, нужно знать — <em>относительно чего?</em></p>
-
-            <div class="material-card concept">
-                <div class="card-title"><span class="emoji">📐</span> Что такое система отсчёта?</div>
-                <p>Это <strong>набор инструментов</strong>, который позволяет точно описать положение тела и его движение. Состоит из трёх частей:</p>
-                <ol>
-                    <li><strong>Тело отсчёта</strong> — объект, относительно которого мы измеряем. Например, Земля, дом, вагон поезда.</li>
-                    <li><strong>Система координат</strong> — сетка (например, оси X, Y, Z), чтобы указать точное положение. Для дороги — достаточно одной оси X. Для полёта дрона — нужны X, Y, Z.</li>
-                    <li><strong>Часы</strong> — чтобы измерять время. Без времени мы не сможем понять, быстро или медленно движется тело.</li>
-                </ol>
-                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
-                    💡 <strong>Зачем это нужно?</strong> Без системы отсчёта невозможно дать численное описание движения. Это как GPS: чтобы навигатор сказал, где вы, он должен знать, откуда считать.
-                </div>
-            </div>
-
-            <div class="material-card example">
-                <div class="card-title"><span class="emoji">🚂</span> Живой пример</div>
-                <p>Представьте, что вы едете в поезде и бросаете мячик вверх.</p>
-                <ul>
-                    <li><strong>Относительно вас (в вагоне):</strong> мячик летит строго вверх и падает вам в руки. Траектория — прямая линия.</li>
-                    <li><strong>Относительно человека на платформе:</strong> мячик летит по параболе, потому что вместе с поездом он движется вперёд.</li>
-                </ul>
-                <p>👉 <strong>Вывод:</strong> траектория, путь, скорость — всё зависит от системы отсчёта!</p>
-            </div>
-
-            <div class="material-card tip">
-                <div class="card-title"><span class="emoji">⚠️</span> Важно запомнить</div>
-                <p>Не существует «абсолютного покоя». Даже если вы сидите дома, вы движетесь вместе с Землёй вокруг Солнца, а Солнце — вокруг центра Галактики. Всё относительно!</p>
-            </div>
-        </section>
-
-        <!-- УРОК 3: Модели тел — материальная точка и твёрдое тело -->
-        <section id="lesson3">
-            <h2>🎯 Урок 3: Как физики упрощают реальный мир — модели тел</h2>
-            <p>Реальные тела сложны — у них есть форма, размер, внутренние части. Чтобы не сойти с ума, физики используют <strong>модели</strong> — упрощённые версии реальности.</p>
-
-            <div class="material-card concept">
-                <div class="card-title"><span class="emoji">🎯</span> Материальная точка</div>
-                <p>Это модель тела, <strong>размерами которого можно пренебречь</strong>. Не потому что оно маленькое, а потому что его размеры не важны для задачи.</p>
-                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
-                    ✅ <strong>Можно использовать:</strong> Землю при расчёте движения вокруг Солнца (расстояние 150 млн км, диаметр Земли — 12 тыс. км → пренебрегаем).<br>
-                    ❌ <strong>Нельзя использовать:</strong> Землю при расчёте суточного вращения — тут размер и форма критичны!<br>
-                    💡 <strong>Зачем?</strong> Чтобы упростить расчёты. Вместо миллиардов точек — одна. Главное — правильно выбрать, когда это допустимо.
-                </div>
-            </div>
-
-            <div class="material-card concept">
-                <div class="card-title"><span class="emoji">🧊</span> Абсолютно твёрдое тело</div>
-                <p>Это система точек, <strong>расстояние между которыми никогда не меняется</strong>. В реальности таких тел нет (всё деформируется), но для многих задач — отличная модель.</p>
-                <p>Примеры: гайка, колесо, маятник, балка моста.</p>
-                <p>Движение твёрдого тела бывает:</p>
-                <ul>
-                    <li><strong>Поступательное</strong> — все точки движутся одинаково (лифт, ящик).</li>
-                    <li><strong>Вращательное</strong> — точки описывают окружности (колесо, стрелка часов).</li>
-                    <li><strong>Плоскопараллельное</strong> — сумма поступательного и вращательного (катящийся мяч).</li>
-                </ul>
-                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
-                    💡 <strong>Почему “абсолютно твёрдое”?</strong> Это идеализация. В реальности любое тело немного сжимается или растягивается, но если это не влияет на задачу — мы пренебрегаем деформацией. Это упрощает математику.
-                </div>
+                <h3 class="card-title"><span class="emoji">🧠</span> Концепции</h3>
+                <p>Разбираем законы и принципы без сложного жаргона — только ясные объяснения и аналогии из жизни.</p>
             </div>
 
             <div class="material-card formula">
-                <div class="card-title"><span class="emoji">📋</span> Сравнительная таблица</div>
-                <table style="width:100%; border-collapse: collapse; margin-top: 1rem; color: var(--text); font-size: 0.95rem;">
-                    <thead>
-                        <tr>
-                            <th style="text-align: left; padding: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.1);">Модель</th>
-                            <th style="text-align: left; padding: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.1);">Когда использовать</th>
-                            <th style="text-align: left; padding: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.1);">Пример</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td style="padding: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.05);">Материальная точка</td>
-                            <td style="padding: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.05);">Размеры тела << расстояния в задаче</td>
-                            <td style="padding: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.05);">Спутник на орбите</td>
-                        </tr>
-                        <tr>
-                            <td style="padding: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.05);">Твёрдое тело</td>
-                            <td style="padding: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.05);">Важна форма, вращение, распределение масс</td>
-                            <td style="padding: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.05);">Вращающаяся дверь</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
-
-        <!-- УРОК 4: Скалярные и векторные величины -->
-        <section id="lesson4">
-            <h2>📊 Урок 4: Скаляры и векторы — почему направление так важно</h2>
-            <p>В физике есть два типа величин — те, у которых есть только число (скаляры), и те, у которых есть ещё и направление (векторы). Путаница между ними — частая ошибка новичков. Давайте разберёмся.</p>
-
-            <div class="material-card concept">
-                <div class="card-title"><span class="emoji">🔢</span> Скалярные величины</div>
-                <p>Это величины, которые описываются <strong>только числом и единицей измерения</strong>. Направления у них нет.</p>
-                <p><strong>Примеры:</strong> время (5 с), путь (10 м), масса (2 кг), температура (20°C).</p>
-                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
-                    💡 <strong>Как складывать?</strong> Арифметически: 3 м + 4 м = 7 м.<br>
-                    💡 <strong>Зачем знать?</strong> Потому что если вы сложите 3 км на север и 4 км на восток как скаляры (3+4=7), вы получите неверный результат. На самом деле вы переместились на 5 км — и это вектор!
-                </div>
-            </div>
-
-            <div class="material-card concept">
-                <div class="card-title"><span class="emoji">➡️</span> Векторные величины</div>
-                <p>Это величины, которые описываются <strong>числом (модулем) + направлением</strong>. Изображаются стрелкой.</p>
-                <p><strong>Примеры:</strong> перемещение, скорость, ускорение, сила.</p>
-                <p>Пример: «20 м/с на север» — это вектор. «20 м/с» — это скаляр (модуль скорости).</p>
-                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
-                    💡 <strong>Как складывать?</strong> По правилам геометрии — например, по теореме Пифагора или правилу параллелограмма.<br>
-                    💡 <strong>Почему направление важно?</strong> Потому что сила, приложенная вверх, поднимает груз, а та же сила, приложенная вбок — сдвигает его. Результат зависит от направления!
-                </div>
-            </div>
-
-            <div class="material-card example">
-                <div class="card-title"><span class="emoji">🧭</span> Практический пример</div>
-                <p>Вы идёте 3 км на восток, потом 4 км на север.</p>
-                <ul>
-                    <li><strong>Путь (скаляр):</strong> 3 + 4 = 7 км. Это длина всего маршрута.</li>
-                    <li><strong>Перемещение (вектор):</strong> прямая из начала в конец. По теореме Пифагора: √(3² + 4²) = 5 км. Направление — северо-восток.</li>
-                </ul>
-                <p>👉 <strong>Вывод:</strong> путь и перемещение — разные вещи! Путь — длина маршрута, перемещение — «прямая линия» от старта до финиша.</p>
-                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
-                    💡 <strong>Когда совпадают?</strong> Только если вы движетесь по прямой без поворотов. Во всех остальных случаях |перемещение| < пути.
-                </div>
-            </div>
-        </section>
-
-        <!-- УРОК 5: Прямолинейное движение -->
-        <section id="lesson5">
-            <h2>⏱️ Урок 5: Прямолинейное движение — равномерное и равноускоренное</h2>
-            <p>Самый простой тип движения — по прямой линии. Даже здесь есть два важных случая: когда скорость постоянна и когда она меняется.</p>
-
-            <div class="material-card concept">
-                <div class="card-title"><span class="emoji">➡️</span> Равномерное движение</div>
-                <p>Тело движется по прямой, и его <strong>скорость не меняется</strong> (ни по величине, ни по направлению). Ускорение = 0.</p>
-                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(107,154,196,0.1); border-left: 4px solid #6b9ac4; border-radius: 8px;">
-                    🧮 <strong>Формулы:</strong><br>
-                    <strong>Скорость: <code>v = s / t</code></strong> — показывает, какой путь проходит тело за единицу времени. Если v=5 м/с — за 1 секунду проходит 5 метров.<br>
-                    <strong>Путь: <code>s = v · t</code></strong> — если знаете скорость и время, легко найти путь.<br>
-                    <strong>Уравнение координаты: <code>x(t) = x₀ + v·t</code></strong> — где x₀ — начальная координата. Позволяет найти положение тела в любой момент времени t.
-                </div>
-                <p>График x(t) — прямая линия. Чем круче наклон — тем больше скорость.</p>
-                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
-                    💡 <strong>Почему график прямой?</strong> Потому что скорость постоянна — за равные промежутки времени тело проходит равные расстояния. Линейная зависимость.
-                </div>
-            </div>
-
-            <div class="material-card concept">
-                <div class="card-title"><span class="emoji">🚀</span> Равноускоренное движение</div>
-                <p>Скорость тела <strong>меняется на одинаковую величину</strong> за равные промежутки времени. Ускорение = const.</p>
-                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(107,154,196,0.1); border-left: 4px solid #6b9ac4; border-radius: 8px;">
-                    🧮 <strong>Формулы:</strong><br>
-                    <strong>Ускорение: <code>a = (v - v₀) / t</code></strong> — показывает, насколько быстро меняется скорость. Если a=2 м/с² — скорость растёт на 2 м/с каждую секунду.<br>
-                    <strong>Скорость: <code>v = v₀ + a·t</code></strong> — если знаете начальную скорость и ускорение, найдёте скорость в любой момент.<br>
-                    <strong>Путь: <code>s = v₀·t + (a·t²)/2</code></strong> — ключевая формула для расчёта пройденного пути при ускорении.<br>
-                    <strong>Без времени: <code>v² - v₀² = 2·a·s</code></strong> — когда не знаете время, но знаете путь и скорости.
-                </div>
-                <p>График v(t) — прямая. График x(t) — парабола.</p>
-                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
-                    💡 <strong>Почему парабола?</strong> Потому что путь зависит от квадрата времени (t²). При ускорении тело за каждую следующую секунду проходит всё большее расстояние — график “загибается” вверх.
-                </div>
-            </div>
-
-            <div class="material-card history">
-                <div class="card-title"><span class="emoji">☄️</span> Свободное падение — частный случай</div>
-                <p>Это равноускоренное движение под действием силы тяжести. Ускорение g ≈ 9.8 м/с² (вниз).</p>
-                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(107,154,196,0.1); border-left: 4px solid #6b9ac4; border-radius: 8px;">
-                    🧮 <strong>Формулы (ось Y вверх):</strong><br>
-                    <strong><code>v_y = v₀y - g·t</code></strong> — минус потому что g направлено вниз, а ось Y — вверх.<br>
-                    <strong><code>y = y₀ + v₀y·t - (g·t²)/2</code></strong> — уравнение координаты для вертикального движения.
-                </div>
-                <p>Пример: камень падает с высоты 20 м. Время падения: <code>t = √(2h/g) = √(40/10) = 2 с</code> (если g=10 для простоты).</p>
-                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
-                    💡 <strong>Почему g вниз?</strong> Потому что сила тяжести тянет тела к центру Земли. Направление ускорения совпадает с направлением силы.
-                </div>
-            </div>
-        </section>
-
-        <!-- УРОК 6: Движение по окружности -->
-        <section id="lesson6">
-            <h2>🌀 Урок 6: Движение по окружности — когда направление всё меняет</h2>
-            <p>Даже если тело движется с постоянной скоростью по кругу — оно <strong>ускоряется</strong>! Потому что направление скорости постоянно меняется. Давайте разберёмся, как это описывать.</p>
-
-            <div class="material-card concept">
-                <div class="card-title"><span class="emoji">🔄</span> Равномерное движение по окружности</div>
-                <p>Модуль скорости постоянен, но направление — нет. Тело движется по окружности радиуса R.</p>
-                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(107,196,160,0.1); border-left: 4px solid #6bc4a0; border-radius: 8px;">
-                    🧮 <strong>Ключевые формулы:</strong><br>
-                    <strong>Линейная скорость: <code>v</code></strong> — это обычная скорость, измеряется в м/с. Направлена по касательной к окружности — именно поэтому, если камень оторвётся от нити, он полетит не к центру, а по касательной!<br>
-                    <strong>Угловая скорость: <code>ω = φ / t</code> (рад/с)</strong> — показывает, на какой угол (в радианах) поворачивается тело за 1 секунду. Если ω=π рад/с — за 1 секунду поворачивается на 180°.<br>
-                    <strong>Период: <code>T = 2πR / v = 2π / ω</code></strong> — время одного полного оборота. Например, секундная стрелка: T=60 с.<br>
-                    <strong>Частота: <code>ν = 1 / T</code></strong> — сколько оборотов в секунду. Измеряется в Герцах (Гц).<br>
-                    <strong>Связь: <code>v = ω · R</code></strong> — чем дальше точка от центра (больше R), тем больше её линейная скорость при том же ω.
-                </div>
-            </div>
-
-            <div class="material-card concept">
-                <div class="card-title"><span class="emoji">🎯</span> Центростремительное ускорение</div>
-                <p>Это ускорение, которое <strong>поворачивает</strong> вектор скорости, не меняя его длину. Направлено к центру окружности.</p>
-                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(107,196,160,0.1); border-left: 4px solid #6bc4a0; border-radius: 8px;">
-                    🧮 <strong>Формулы:</strong><br>
-                    <strong><code>a_ц = v² / R</code></strong> — если знаете линейную скорость и радиус.<br>
-                    <strong><code>a_ц = ω² · R</code></strong> — если знаете угловую скорость и радиус.<br>
-                    <strong>Почему к центру?</strong> Потому что для того, чтобы тело двигалось по кругу, на него должна действовать сила, направленная к центру (например, натяжение нити или сила трения). Ускорение всегда совпадает по направлению с силой (второй закон Ньютона).
-                </div>
-                <p>Пример: автомобиль на повороте радиусом 50 м со скоростью 20 м/с: <code>a = 400 / 50 = 8 м/с²</code>.</p>
-                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
-                    💡 <strong>Почему “центростремительное”?</strong> Потому что “стремится к центру”. Без этого ускорения тело бы двигалось по прямой (по инерции), а ускорение “заставляет” его поворачивать.
-                </div>
-            </div>
-
-            <div class="material-card pro">
-                <div class="card-title"><span class="emoji">📉</span> Общий случай криволинейного движения</div>
-                <p>Любое криволинейное движение можно разложить на две компоненты ускорения:</p>
-                <ul>
-                    <li><strong>Тангенциальное (a_τ)</strong> — меняет <em>модуль</em> скорости («газ/тормоз»). Направлено по касательной к траектории.</li>
-                    <li><strong>Нормальное (a_n)</strong> — меняет <em>направление</em> («руль»). Направлено к центру кривизны траектории.</li>
-                </ul>
-                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(107,196,160,0.1); border-left: 4px solid #6bc4a0; border-radius: 8px;">
-                    🧮 <strong>Полное ускорение:</strong><br>
-                    <code>a = √(a_τ² + a_n²)</code> — по теореме Пифагора, потому что компоненты перпендикулярны.<br>
-                    <strong>Почему так?</strong> Потому что любое изменение скорости можно представить как изменение длины вектора (a_τ) + изменение его направления (a_n).
-                </div>
-                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
-                    💡 <strong>Когда a_τ = 0?</strong> При равномерном движении по окружности — скорость по модулю не меняется, только направление.<br>
-                    💡 <strong>Когда a_n = 0?</strong> При прямолинейном движении — направление скорости не меняется.
-                </div>
-            </div>
-        </section>
-
-        <!-- УРОК 7: Принцип относительности Галилея -->
-        <section id="lesson7">
-            <h2>🌍 Урок 7: Принцип относительности Галилея — почему все системы равны</h2>
-            <p>Это один из самых красивых принципов физики. Он говорит: <strong>законы механики одинаковы для всех, кто движется равномерно и прямолинейно</strong>. Давайте разберёмся, что это значит.</p>
-
-            <div class="material-card history">
-                <div class="card-title"><span class="emoji">🧑‍🔬</span> Формулировка</div>
-                <p>«Во всех инерциальных системах отсчёта (ИСО) все механические явления протекают одинаково».</p>
-                <p>ИСО — это система, которая покоится или движется равномерно и прямолинейно.</p>
-                <p>👉 <strong>Следствие:</strong> Вы не сможете понять, движется ваша лаборатория или стоит, не выглядывая в окно! Все эксперименты дадут одинаковые результаты.</p>
-                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
-                    💡 <strong>Почему “инерциальные”?</strong> Потому что в них выполняется закон инерции: тело, на которое не действуют силы, либо покоится, либо движется равномерно и прямолинейно. В неинерциальных системах (например, в ускоряющемся лифте) этот закон нарушается.
-                </div>
-            </div>
-
-            <div class="material-card example">
-                <div class="card-title"><span class="emoji">⚓</span> Пример: Мяч на корабле</div>
-                <p>На корабле, идущем равномерно, вы бросаете мяч вертикально вверх. Он падает вам в руки.</p>
-                <p>Для наблюдателя на берегу мяч летит по параболе — но законы Ньютона работают одинаково в обеих системах!</p>
-                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
-                    💡 <strong>Главный вывод:</strong> Не существует “истинной” системы отсчёта. Все ИСО равноправны. Это фундаментальный принцип, на котором строится вся классическая механика.
-                </div>
-            </div>
-
-            <div class="material-card formula">
-                <div class="card-title"><span class="emoji">↔️</span> Преобразования Галилея</div>
-                <p>Как связаны координаты в двух ИСО? Если система K' движется относительно K со скоростью V₀ вдоль оси X:</p>
-                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(196,107,160,0.1); border-left: 4px solid #c46ba0; border-radius: 8px;">
-                    🧮 <strong>Формулы:</strong><br>
-                    <strong><code>x = x' + V₀·t</code></strong> — координата в неподвижной системе = координата в подвижной + смещение системы за время t.<br>
-                    <strong><code>y = y'</code></strong> — по перпендикулярным осям ничего не меняется.<br>
-                    <strong><code>z = z'</code></strong> — аналогично.<br>
-                    <strong><code>t = t'</code></strong> ← Время абсолютно! Это значит, что часы в обеих системах идут одинаково — ключевое допущение классической механики.
-                </div>
-                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
-                    💡 <strong>Зачем нужны преобразования?</strong> Чтобы перевести описание движения из одной системы в другую. Например, если вы знаете, как движется мяч относительно поезда, вы можете рассчитать, как он движется относительно земли.
-                </div>
-            </div>
-
-            <div class="material-card formula">
-                <div class="card-title"><span class="emoji">➕</span> Сложение скоростей</div>
-                <div class="formula" style="margin-top: 1rem; padding: 1rem; background: rgba(196,107,160,0.1); border-left: 4px solid #c46ba0; border-radius: 8px;">
-                    🧮 <strong>Формула:</strong><br>
-                    <strong><code>→v = →v' + →V₀</code></strong><br>
-                    где →v — скорость в неподвижной СО,<br>
-                    →v' — скорость в подвижной СО,<br>
-                    →V₀ — скорость подвижной СО.<br>
-                    <strong>Пример:</strong> Человек идёт по кораблю со скоростью 2 м/с вперёд (→v'), корабль движется со скоростью 10 м/с (→V₀). Скорость человека относительно берега: 2 + 10 = 12 м/с.
-                </div>
-            </div>
-
-            <div class="material-card pro">
-                <div class="card-title"><span class="emoji">⚠️</span> Ограничение</div>
-                <p>Принцип Галилея работает только при скоростях << скорости света (c ≈ 300 000 км/с). При больших скоростях действует <strong>теория относительности Эйнштейна</strong>, где время и пространство становятся относительными.</p>
-                <div class="tip" style="margin-top: 1rem; padding: 1rem; background: rgba(160,196,107,0.1); border-left: 4px solid #a0c46b; border-radius: 8px;">
-                    💡 <strong>Почему нарушается?</strong> Потому что при скоростях, близких к свету, время в движущейся системе замедляется, а длина сокращается. Преобразования Галилея заменяются на преобразования Лоренца. Но для повседневной жизни (машины, самолёты, ракеты) галилеевская механика работает идеально.
-                </div>
-            </div>
-        </section>
-
-        <!-- УРОК 8: Тест -->
-        <section id="lesson8">
-            <h2>🧠 Урок 8: Проверь себя — финальный тест</h2>
-            <p>Поздравляем! Вы прошли весь курс. Теперь проверьте, насколько хорошо вы усвоили материал. Выберите один правильный ответ на каждый вопрос.</p>
-
-            <div class="material-card task">
-                <div class="card-title"><span class="emoji">❓</span> Вопрос 1</div>
-                <p>Что НЕ входит в систему отсчёта?</p>
-                <div class="test-option">а) Тело отсчёта</div>
-                <div class="test-option">б) Система координат</div>
-                <div class="test-option">в) Температура воздуха</div>
+                <h3 class="card-title"><span class="emoji">🧮</span> Формулы</h3>
+                <p>Каждая формула сопровождается выводом, пояснением и примером применения. Никакой зубрёжки — только понимание.</p>
             </div>
 
             <div class="material-card task">
-                <div class="card-title"><span class="emoji">❓</span> Вопрос 2</div>
-                <p>Какая величина — векторная?</p>
-                <div class="test-option">а) Масса</div>
-                <div class="test-option">б) Путь</div>
-                <div class="test-option">в) Перемещение</div>
-            </div>
-
-            <div class="material-card task">
-                <div class="card-title"><span class="emoji">❓</span> Вопрос 3</div>
-                <p>При равномерном движении по окружности ускорение направлено...</p>
-                <div class="test-option">а) По касательной</div>
-                <div class="test-option">б) К центру</div>
-                <div class="test-option">в) Против движения</div>
-            </div>
-
-            <div class="material-card task">
-                <div class="card-title"><span class="emoji">❓</span> Вопрос 4</div>
-                <p>Тело разгоняется из состояния покоя с ускорением 2 м/с². Какой путь оно пройдёт за 3 секунды?</p>
-                <div class="test-option">а) 6 м</div>
-                <div class="test-option">б) 9 м</div>
-                <div class="test-option">в) 18 м</div>
-            </div>
-
-            <div class="material-card task">
-                <div class="card-title"><span class="emoji">❓</span> Вопрос 5</div>
-                <p>Согласно Галилею, ускорение в разных ИСО...</p>
-                <div class="test-option">а) Разное</div>
-                <div class="test-option">б) Одинаковое</div>
-                <div class="test-option">в) Зависит от скорости</div>
-            </div>
-
-            <div class="material-card tip">
-                <div class="card-title"><span class="emoji">🔑</span> Ответы и самопроверка</div>
-                <p><strong>Правильные ответы:</strong> 1 — в, 2 — в, 3 — б, 4 — б (s = at²/2 = 2·9/2 = 9 м), 5 — б.</p>
-                <p>✅ <strong>5/5</strong> — Вы отлично усвоили курс! Поздравляем!<br>
-                   ✅ <strong>4/5</strong> — Очень хорошо! Повторите один раздел.<br>
-                   ✅ <strong>3/5 или меньше</strong> — Не расстраивайтесь! Пройдите курс ещё раз — теперь вы поймёте ещё больше.</p>
-                <p>📌 <strong>Совет:</strong> Вернитесь к тем разделам, где были ошибки. Курс всегда здесь — учитесь в своём темпе.</p>
-            </div>
-
-            <div class="material-card pro">
-                <div class="card-title"><span class="emoji">🎓</span> Что дальше?</div>
-                <p>Вы освоили кинематику — первую ступень механики. Следующий шаг — <strong>динамика</strong> (почему тела движутся — законы Ньютона) и <strong>статика</strong> (когда тела покоятся). У вас отлично получается — продолжайте в том же духе!</p>
+                <h3 class="card-title"><span class="emoji">✅</span> Задачи</h3>
+                <p>Практика — ключ к успеху. После каждой темы тебя ждут задачи с пошаговыми решениями и подсказками.</p>
             </div>
         </section>
 
         <!-- FOOTER -->
-<footer>
-    <div class="footer-content">
-
-        <div class="footer-section">
-            <h3>📚 Повторить материал</h3>
-            <ul>
-                <li><a href="#lesson1">📍 Урок 1: Что такое движение?</a></li>
-                <li><a href="#lesson2">📏 Урок 2: Система отсчёта</a></li>
-                <li><a href="#lesson3">🎯 Урок 3: Модели тел</a></li>
-                <li><a href="#lesson4">📊 Урок 4: Скаляры и векторы</a></li>
-                <li><a href="#lesson5">⏱️ Урок 5: Прямолинейное движение</a></li>
-                <li><a href="#lesson6">🌀 Урок 6: Движение по окружности</a></li>
-                <li><a href="#lesson7">🌍 Урок 7: Относительность Галилея</a></li>
-            </ul>
-        </div>
-
-        <div class="footer-section">
-            <h3>🧠 Ключевые понятия</h3>
-            <ul>
-                <li>Материальная точка — когда размерами можно пренебречь</li>
-                <li>Система отсчёта — тело + координаты + часы</li>
-                <li>Вектор vs Скаляр — направление имеет значение!</li>
-                <li>Центростремительное ускорение — почему тело не летит по касательной</li>
-                <li>Преобразования Галилея — x = x' + V₀·t, t = t'</li>
-                <li>Путь ≠ Перемещение — длина маршрута vs прямая линия</li>
-            </ul>
-        </div>
-
-        <div class="footer-section">
-            <h3>🚀 Что дальше?</h3>
-            <p>Поздравляем с завершением курса! Вы готовы к следующему уровню:</p>
-            <ul>
-                <li><strong>Динамика</strong> — почему тела движутся (законы Ньютона)</li>
-                <li><strong>Статика</strong> — когда тела находятся в равновесии</li>
-                <li><strong>Законы сохранения</strong> — энергия, импульс, момент импульса</li>
-                <li><strong>Механика жидкостей и газов</strong> — давление, закон Паскаля, Архимед</li>
-            </ul>
-        </div>
-
-        <div class="footer-section">
-            <h3>📖 Источники и справочники</h3>
-            <ul>
-                <li><a href="https://ru.wikipedia.org/wiki/Механическое_движение" target="_blank">Википедия: Механическое движение</a></li>
-                <li><a href="https://skysmart.ru/articles/physics/mehanicheskoe-dvizhenie" target="_blank">Skysmart: Основы кинематики</a></li>
-                <li><a href="https://interneturok.ru/lesson/physics/10-klass/mehanikakinematika/kinematika-mehanicheskoe-dvizhenie-sistema-otscheta-materialnaya-tochka-traektoriya-put" target="_blank">ИнтернетУрок: Система отсчёта</a></li>
-                <li><a href="https://www.yaklass.ru/p/fizika/9-klass/mekhanicheskoe-dvizhenie-i-sposoby-ego-opisaniia-12594/priamolineinoe-ravnouskorennoe-dvizhenie-uskorenie-12595/re-44893060-8c18-4db3-94aa-19942b42cb7d" target="_blank">ЯКласс: Равноускоренное движение</a></li>
-                <li><a href="https://ege-study.ru/ru/ege/materialy/fizika/ravnomernoe-dvizhenie-po-okruzhnosti/" target="_blank">EGE-Study: Движение по окружности</a></li>
-            </ul>
-        </div>
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Курс по физике</h3>
+                    <p>Создан для студентов, школьников и всех, кто хочет понять, как устроена Вселенная.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="lesson1.html">Первая пара</a></li>
+                        <li><a href="lesson2.html">Вторая пара</a></li>
+                        <li><a href="lesson3.html">Третья пара</a></li>
+                        <li><a href="lesson4.html">Четвёртая пара</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p>Есть вопросы? Напиши нам: <a href="mailto:physics@example.com">physics@example.com</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Курс по физике. Все права защищены. <a href="#">Политика конфиденциальности</a>
+            </div>
+        </footer>
 
     </div>
 
-    <div class="footer-bottom">
-        © 2025 • Онлайн-курс «Кинематика с нуля» • Основано на фундаментальных принципах классической механики • 
-        <a href="#lesson8">Пройти тест снова</a> • Учитесь с удовольствием!
-    </div>
-</footer>
-
-    </div>
-
-    <!-- Скрипт для анимации при прокрутке -->
+    <!-- JS для анимации при скролле (опционально, если понадобится позже) -->
     <script>
+        // Простая анимация появления секций при скролле
         document.addEventListener("DOMContentLoaded", function() {
             const sections = document.querySelectorAll("section");
-
             const observer = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
                         entry.target.classList.add("visible");
-                        // Анимация заголовков и параграфов внутри
-                        const h2 = entry.target.querySelector('h2');
-                        const ps = entry.target.querySelectorAll('p');
-                        if (h2) h2.style.animation = "fadeIn 0.6s ease-out forwards";
-                        ps.forEach(p => {
-                            p.style.animation = "fadeIn 0.6s ease-out forwards";
-                        });
                     }
                 });
             }, { threshold: 0.1 });
