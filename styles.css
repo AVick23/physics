@@ -678,3 +678,49 @@ html {
     scroll-behavior: smooth;
 }
 
+/* ============= IMAGE CONTAINER — 16:9 RATIO ============= */
+.img-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px; /* Ограничивает максимальную ширину, чтобы не растягивалось на весь экран */
+    margin: 2.5rem auto; /* Центрирует и добавляет отступы сверху/снизу */
+    background: rgba(30, 30, 35, 0.5); /* Полупрозрачный фон для контраста */
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(255,255,255,0.05);
+    transition: var(--transition-fast);
+}
+
+.img-container:hover {
+    box-shadow: var(--shadow-hover), var(--glow);
+    transform: translateY(-4px);
+}
+
+.img-container::before {
+    content: "";
+    display: block;
+    padding-top: 56.25%; /* 9 / 16 = 0.5625 → 56.25% — это волшебное число для 16:9 */
+}
+
+.img-container img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Сохраняет пропорции, не обрезая. Используйте "cover", если нужно заполнить полностью (но может обрезать) */
+    object-position: center; /* Центрирует изображение внутри контейнера */
+    border-radius: var(--border-radius);
+}
+
+/* Опционально: подпись под изображением */
+.img-caption {
+    padding: 0.8rem 1rem;
+    font-size: 0.95rem;
+    color: var(--light-text);
+    text-align: center;
+    background: rgba(0, 0, 0, 0.2);
+    border-bottom-left-radius: var(--border-radius);
+    border-bottom-right-radius: var(--border-radius);
+}
